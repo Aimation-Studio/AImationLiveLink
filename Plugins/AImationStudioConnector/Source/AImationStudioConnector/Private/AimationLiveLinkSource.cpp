@@ -153,7 +153,7 @@ void AimationLiveLinkSource::OnSocketClose()
 
 void AimationLiveLinkSource::OnMessage(const FString& Message)
 {
-    UE_LOG(LogTemp, Log, TEXT("Received string message on the socket, but string messages are not implemented, aimation connector expects binary messages."), *Message);
+    UE_LOG(LogTemp, Log, TEXT("Received string message on the socket, but string messages are not implemented, aimation connector expects binary messages."));
 }
 
 void AimationLiveLinkSource::Connect()

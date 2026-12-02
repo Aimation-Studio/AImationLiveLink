@@ -104,7 +104,7 @@ bool AimationHelpers::PacketToStringImpl(const UStruct* StructDefinition, const 
         }
 
         // set the value on the output object
-        JsonObject->Values.Add(VariableName, JsonValue);
+        JsonObject->SetField(VariableName, JsonValue);
     }
 
     TSharedRef<TJsonWriter<TCHAR, TCondensedJsonPrintPolicy<TCHAR>> > JsonWriter = TJsonWriterFactory<TCHAR, TCondensedJsonPrintPolicy<TCHAR>>::Create(&OutJsonString, Indent);
