@@ -19,12 +19,12 @@ public:
     // Override functions required by ULiveLinkSourceFactory
     FText GetSourceDisplayName() const override
     {
-        return FText::FromString("AImation Studio");
+        return FText::FromString("AImation Studio (Legacy WebSocket)");
     }
 
     FText GetSourceTooltip() const override
     {
-        return FText::FromString("Connects to AImation Studio.");
+        return FText::FromString("Connect to an older Studio build using the binary WebSocket protocol.");
     }
 
     EMenuType GetMenuType() const override { return EMenuType::SubPanel; }
