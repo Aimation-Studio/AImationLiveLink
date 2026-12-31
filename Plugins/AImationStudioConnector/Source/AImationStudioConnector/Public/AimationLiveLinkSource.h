@@ -2,6 +2,8 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Engine/TimerHandle.h"
+#include "HAL/ThreadSafeBool.h"
 #include "ILiveLinkSource.h"
 #include "AimationWebSocket.h"
 #include "AimationLiveLinkSettings.h"

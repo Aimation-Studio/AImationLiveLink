@@ -3,6 +3,7 @@
 
 #include <Containers/UnrealString.h>
 #include <LiveLinkSourceSettings.h>
+#include "Runtime/Launch/Resources/Version.h"
 #include "AimationLiveLinkSettings.generated.h"
 
 USTRUCT()

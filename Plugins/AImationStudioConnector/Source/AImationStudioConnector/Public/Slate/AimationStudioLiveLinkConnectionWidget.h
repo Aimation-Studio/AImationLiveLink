@@ -4,6 +4,7 @@
 #include "CoreMinimal.h"
 #include "AimationLiveLinkSettings.h"
 #include "Widgets/SCompoundWidget.h"
+#include "Widgets/Input/SButton.h"
 #include "Widgets/Input/SEditableTextBox.h"
 #include "Widgets/Input/SNumericEntryBox.h"
 #include <Containers/UnrealString.h>

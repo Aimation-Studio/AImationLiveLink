@@ -7,6 +7,7 @@
 #include "Protocol/BinaryDataHeader.hpp"
 #include "Protocol/BinaryBlobData.hpp"
 #include "Algo/Find.h"
+#include "Serialization/MemoryReader.h"
 
 UAimationWebSocket::UAimationWebSocket() : WebSocket(nullptr)
 {

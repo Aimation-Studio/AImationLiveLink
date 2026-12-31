@@ -1,5 +1,6 @@
 #include "StudioPose.h"
 
+#include "EngineDefines.h"
 #include "Dom/JsonObject.h"
 #include "Serialization/JsonSerializer.h"
 

@@ -2,6 +2,8 @@
 #include "Slate/AimationStudioLiveLinkConnectionWidget.h"
 #include "Widgets/Input/SButton.h"
 #include "Widgets/Text/STextBlock.h"
+#include "Widgets/Layout/SSeparator.h"
+#include "Widgets/SBoxPanel.h"
 #include "Widgets/Layout/SBox.h"
 #include "Widgets/Layout/SUniformGridPanel.h"
 #include <Interfaces/IPv4/IPv4Address.h>

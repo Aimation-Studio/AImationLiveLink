@@ -4,6 +4,9 @@
 
 # Do not ignore git files in the root of the repo.
 !/.git*
+!/README.md
+!/Docs/LiveLink.gif
+!/Scripts/Package-Connector.ps1
 
 # Do not ignore current project's `.uproject`.
 !/*.uproject

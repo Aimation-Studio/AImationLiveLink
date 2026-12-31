@@ -5,6 +5,8 @@
 #include "AimationWebSocket.h"
 #include "Protocol/RegisterBodySubject.h"
 #include "Protocol/RegisterEngineConnector.h"
+#include "Editor.h"
+#include "TimerManager.h"
 #include <Editor/EditorEngine.h>
 #include <ILiveLinkClient.h>
 #include <Roles/LiveLinkAnimationRole.h>
